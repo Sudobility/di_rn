@@ -81,7 +81,7 @@ export interface RNAppInitOptions {
  * Subscriptions/RevenueCat are intentionally NOT initialized here. RevenueCat is
  * optional and platform-specific; each app initializes it at startup via
  * `initializeSubscription` from @sudobility/subscription_lib with the adapter
- * from @sudobility/subscription_pages_rn (React Native).
+ * from @sudobility/subscription_pages.
  *
  * @param options - Configuration options
  * @returns The initialized analytics service
